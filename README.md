@@ -344,6 +344,65 @@ footer {
             </aside>
         </section>
 
+# Lanjutan
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Layout Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h1>Hubungi Kami</h1>
+        </header>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="artikel.html">Artikel</a>
+            <a href="about.html">About</a>
+            <a href="kontak.html" class="active">Kontak</a>
+        </nav>
+
+        <section id="wrapper">
+            <section id="main">
+                <article class="entry">
+                    <h2>Formulir Kontak</h2>
+                    <p>Silakan isi form berikut untuk menghubungi kami:</p>
+                    <form action="#" method="post" class="contact-form">
+                        <label for="nama">Nama:</label><br>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required><br><br>
+
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required><br><br>
+
+                        <label for="pesan">Pesan:</label><br>
+                        <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda..." required></textarea><br><br>
+
+                        <button type="submit" class="btn btn-default">Kirim</button>
+                    </form>
+                </article>
+            </section>
+
+            <aside id="sidebar">
+                <div class="widget-box">
+                    <h3 class="title">Informasi Kontak</h3>
+                    <p>Email: info@universitaspb.ac.id</p>
+                    <p>Alamat: Jl. Inspeksi Kalimalang No.9, Cibatu, Kec. Cikarang Pusat</p>
+                    <p>Telepon: (021) 28518181</p>
+                </div>
+            </aside>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 - Universitas Pelita Bangsa</p>
+        </footer>
+    </div>
+</body>
+</html>
         <footer>
             <p>&copy; 2025 - Universitas Pelita Bangsa</p>
         </footer>
