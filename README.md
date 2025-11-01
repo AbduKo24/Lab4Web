@@ -99,10 +99,6 @@
 </body>
 </html>
 ```
-# Output
-```
-Screenshot 2025-10-17 000125.png
-
 ## CSS 
 ```css
 /* Import Google Font */
